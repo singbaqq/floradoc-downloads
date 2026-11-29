@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "1.0",
+  "version": "0.1.11",
+  "tag": "v0.1.11",
+  "channel": "preview",
+  "releaseDate": "2026-11-29",
+  "releaseNotes": {
+    "zh-CN": [
+      "resource.json 现可声明 usage: fragment、parameters 与 editor，把 DOCX 片段登记为可复用模板资源；document 用途和省略 usage 的资源保持原有整体模板行为。",
+      "Markdown 的 fd:template 支持 res:<id>[@版本] 资源引用和 params 实例参数，同一模板的多个引用互不污染；直接引用 ./devices.docx 仍然兼容。",
+      "fd:data-only 可把只用于取数的表格从 DOCX 正文隐藏，同时保留其结构化数据供模板引用使用。",
+      "已知限制：片段资源仅支持 DOCX；参数仅支持 string、number、boolean；editor 仅为元数据，不驱动生成；当前不提供表达式参数、Word 条件列隐藏或持久化模板实例。"
+    ],
+    "en": [
+      "resource.json can now declare usage: fragment, parameters, and editor, registering a DOCX fragment as a reusable template resource; document usage and resources that omit usage keep their existing whole-document behavior.",
+      "Markdown fd:template now supports res:<id>[@version] resource references and per-instance params; repeated references to the same template do not leak parameters into one another, and direct ./devices.docx references remain compatible.",
+      "fd:data-only hides a table that exists only for data extraction from the DOCX body while keeping its structured data available to template references.",
+      "Known limits: fragment resources are DOCX-only; parameters support only string, number, and boolean; editor is metadata only and does not drive generation; expression parameters, conditional Word columns, and persisted template instances are not provided."
+    ]
+  },
+  "requirements": {
+    "zh-CN": [
+      "Windows 10 或更新版本，x64。",
+      "无需单独安装 .NET SDK、Python 或 Microsoft Word。"
+    ],
+    "en": [
+      "Windows 10 or later, x64.",
+      "No separate .NET SDK, Python, or Microsoft Word installation is required."
+    ]
+  },
+  "installation": {
+    "zh-CN": [
+      "安装器：运行 FloraDoc-Setup-win-x64.exe，按向导安装，重新打开 PowerShell 后运行 floradoc --version。",
+      "便携 ZIP：解压到可写目录，在解压目录内运行 .\\floradoc.exe --version。",
+      "模板资源用法见安装目录 docs\\USER-GUIDE.zh-CN.md 的“复用 DOCX 模板资源与实例参数”一节；随包资源示例位于 floradoc\\catalogs\\templates\\devices。"
+    ],
+    "en": [
+      "Installer: run FloraDoc-Setup-win-x64.exe, follow the setup wizard, open a new PowerShell window, and run floradoc --version.",
+      "Portable ZIP: extract it to a writable directory and run .\\floradoc.exe --version there.",
+      "For template resources, see the reusable DOCX template resources section in docs\\USER-GUIDE.zh-CN.md; the packaged example resource is under floradoc\\catalogs\\templates\\devices."
+    ]
+  },
+  "assets": [
+    {
+      "name": "FloraDoc for Windows x64",
+      "platform": "windows",
+      "architecture": "x64",
+      "format": "installer",
+      "fileName": "FloraDoc-Setup-win-x64.exe",
+      "downloadUrl": "https://github.com/singbaqq/floradoc-release/releases/download/v0.1.11/FloraDoc-Setup-win-x64.exe",
+      "fileSize": 13572479,
+      "sha256": "480f04e984b7d48f344c344f6698c97be45d8fd210b58f4cb6e47c4203677aea"
+    },
+    {
+      "name": "FloraDoc Portable Preview for Windows x64",
+      "platform": "windows",
+      "architecture": "x64",
+      "format": "zip",
+      "fileName": "FloraDoc-Word-Preview-win-x64.zip",
+      "downloadUrl": "https://github.com/singbaqq/floradoc-release/releases/download/v0.1.11/FloraDoc-Word-Preview-win-x64.zip",
+      "fileSize": 20025965,
+      "sha256": "3d7f2d9b54479bfd86ceebc7501d57ffd5c0cbff973ab63c60bf26dc49abf789"
+    }
+  ],
+  "checksumsUrl": "https://github.com/singbaqq/floradoc-release/releases/download/v0.1.11/SHA256SUMS.txt"
+}
